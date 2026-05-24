@@ -1,0 +1,9 @@
+# SSH private key
+id_rsa
+id_rsa.pub
+
+# Local Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
